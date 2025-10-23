@@ -9,7 +9,6 @@ use App\Livewire\Eventos\EventoForm;
 | RUTAS PÚBLICAS
 |--------------------------------------------------------------------------
 */
-
 // Página principal
 Route::get('/', function () {
     return view('welcome');
