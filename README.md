@@ -59,3 +59,11 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+
+
+Categoría	Tecnología	Uso
+Backend (PHP)	Laravel 10+	Framework principal.
+Frontend (JS/CSS)	Livewire 3	Interfaz dinámica y reactividad (RF7, RF12).
+Autenticación	Laravel Jetstream	Gestión de usuarios (Registro, Login, Perfil) (RF11).
+Base de Datos	MySQL	Almacenamiento de eventos, boletas y transacciones.
+Seguridad	Google reCAPTCHA (API)	Protección del formulario de registro contra bots.
